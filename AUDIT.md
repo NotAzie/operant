@@ -2,30 +2,47 @@
 
 - **Purpose:** Operant — Autonomous Operational Intelligence Engine, Bi-Temporal Reality Consensus Kernel, and Governed Execution Mesh
 - **Language:** TypeScript
-- **Last upstream push:** 2026-12-14
+- **Default branch:** `main`
+- **Audit branch:** `chore/improve-today` — 2 commit(s) ahead of `main`, pushed
+- **Last upstream push:** 2026-12-21
 - **Size:** 0.5 MB
-- **Stars / fork / archived:** 0 / false / false
-- **Branch state:** chore/improve-today (1 commit(s))
+- **Stars / fork / archived:** 0 / no / no
+- **License:** no LICENSE file (owner license choice required; not guessed)
+- **.gitignore:** yes
+- **Tracked files:** 255 (test files: 25)
+- **Commits ahead of default:**
+  - `c012002 docs: add per-repo audit summary`
+  - `7ede300 fix(operant): supply dummy DATABASE_URL for offline drizzle-kit check`
 
 ## Checks run
 
 | Check | Result |
 |---|---|
-| Verification matrix | `pnpm install        ` rc=0<br>`pnpm build          ` rc=0<br>`pnpm test           ` rc=0 |
-| Latest CI | failure |
-| Tracked files | 253 (tests: 25) |
+| Verification matrix | pnpm install rc=0; pnpm build rc=0; pnpm test rc=0 |
+| Latest CI on branch | NO_RUNS |
+| License / .gitignore | no LICENSE file (owner license choice required; not guessed) / yes |
+| Tracked files | 255 (25 test files) |
 
 ## Findings
 
-- No LICENSE file (owner license choice required).
-- CI fixed with dummy DATABASE_URL for offline drizzle check; no LICENSE.
+- **[MEDIUM] Missing LICENSE:** no license file; owner choice required.
+- **[INFO]** CI fixed with dummy DATABASE_URL for the offline drizzle check; pnpm install/build/test pass; 25 test files / 255 tracked files.
 
 ## State
 
-- Works: per the verification matrix above (or static/no-build if no manifest).
-- Broken/half-built: see findings; several repos are old/small experiments with no CI, no tests, or no license.
-- Dead: none identified as archived; `short-handle-discovery-test` is a duplicate, not dead code.
-- Scope: automated audit + build matrix, not a line-by-line code review. See `reports/00-inventory.md` for the cross-repo summary and `MERGE.md` for branch changes.
+### Works
+- Autonomous operational intelligence/bi-temporal kernel; install/build/test green; CI step fixed locally.
+
+### Broken / half-built
+- No LICENSE; branch CI not rerun; no build/test defect.
+
+### Dead
+- None archived.
+
+### Evidence / scope
+- Local matrix and file counts are from `journal/2026-12-21.md`, `scratch/matrix.txt` (where present), and `git ls-files`; this is an automated audit, not a line-by-line code review.
+- Branch is pushed; no merge to `main` and no force-push were performed.
 
 ## Highest-value next step
-- See the per-repo note in `reports/00-inventory.md`; for changed repos, read `MERGE.md` on the branch.
+
+- Owner decision on LICENSE; merge/re-run CI.
