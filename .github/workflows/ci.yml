@@ -53,4 +53,7 @@ jobs:
         run: pnpm build
 
       - name: Drizzle schema and migration journal check
+        env:
+          # drizzle-kit reads the URL to resolve the dialect; this check is offline.
+          DATABASE_URL: mysql://drizzle:drizzle@localhost:3306/drizzle_check
         run: pnpm exec drizzle-kit check
